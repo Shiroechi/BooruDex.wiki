@@ -1,6 +1,6 @@
 # Artist
 
-Search all artist with name contain "kantoku"
+## Search all artist with name contain "kantoku".
 
 ```C#
 var client = new DanbooruDonmai();
@@ -13,7 +13,7 @@ foreach (var artist in artists)
 
 # Pool
 
-Search all pool with name contain "touhou".
+## Search all pool with name contain "touhou".
 
 ```C#
 var client = new DanbooruDonmai();
@@ -25,7 +25,7 @@ foreach (var pool in pools)
 }
 ```
 
-Get all post inside the pool (use the pool id)
+## Get all post inside the pool (use the pool id).
 
 ```C#
 var client = new DanbooruDonmai();
@@ -45,7 +45,7 @@ foreach (var pool in pools)
 
 # Post
 
-Get 10 random post without specific tags
+## Get 10 random post without specific tags.
 
 ```C#
 var client = new DanbooruDonmai();
@@ -57,7 +57,7 @@ foreach (var post in posts)
 }
 ```
 
-Get 10 random post with specific tags (azur_lane)
+## Get 10 random post with specific tags (azur_lane).
 
 ```C#
 var client = new DanbooruDonmai();
@@ -71,7 +71,8 @@ foreach (var post in posts)
 
 # Tag
 
-Search a Tag with name contain "loli" 
+## Search a Tag with name contain "loli".
+ 
 Can use asterisk (*) 
 
 ```C#
@@ -86,7 +87,7 @@ foreach (var tag in tags)
 
 # Wiki
 
-Search wiki with title contain "azur lane"
+## Search wiki with title contain "azur lane".
 
 ```C#
 var client = new DanbooruDonmai();
