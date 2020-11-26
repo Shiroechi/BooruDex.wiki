@@ -3,7 +3,7 @@ Welcome to the BooruDex wiki!
 You can contribute to the wiki.
 
 Table of Contents
-- [Home]()
+- [Home](https://github.com/Shiroechi/BooruDex/wiki)
 - [Documentation]()
   - [Danbooru]()
   - [Moebooru]()
