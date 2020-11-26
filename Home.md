@@ -11,4 +11,4 @@ Table of Contents
   - [Moebooru](https://github.com/Shiroechi/BooruDex/wiki/Moebooru)
 - [How to use]()
   - [Custom client]()
-  - [Example]()
+  - [Example](https://github.com/Shiroechi/BooruDex/wiki/Example)
