@@ -1,4 +1,4 @@
-List of gelbooru02method:
+List of gelbooru02 method:
 
 **More detailed description of method read in XML documentation**
 
