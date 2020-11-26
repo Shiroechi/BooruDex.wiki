@@ -1,4 +1,4 @@
-List of danbooru method:
+List of moebooru method:
 
 **More detailed description of method read in XML documentation**
 
