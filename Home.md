@@ -10,5 +10,5 @@ Table of Contents
   - [Gelbooru02](https://github.com/Shiroechi/BooruDex/wiki/Gelbooru02)
   - [Moebooru](https://github.com/Shiroechi/BooruDex/wiki/Moebooru)
 - [How to use]()
-  - [Custom client]()
+  - [Custom client](https://github.com/Shiroechi/BooruDex/wiki/Custom-Client)
   - [Example](https://github.com/Shiroechi/BooruDex/wiki/Example)
