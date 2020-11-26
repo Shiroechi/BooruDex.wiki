@@ -4,7 +4,7 @@ You can contribute to the wiki.
 
 Table of Contents
 - [Home](https://github.com/Shiroechi/BooruDex/wiki)
-- [Documentation]()
+- [Documentation](https://github.com/Shiroechi/BooruDex/wiki/Documentation)
   - [Danbooru]()
   - [Moebooru]()
   - [Gelbooru]()
